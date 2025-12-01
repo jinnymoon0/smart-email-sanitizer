@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: smart-email-sanitizer
+Version: 0.1.0
+Summary: Smart Email Sanitizer / DLP tool in Python
+Author: Jinny Moon
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi
+Requires-Dist: uvicorn[standard]
+Requires-Dist: pydantic
+
+# Smart Email Sanitizer
+
+A cross-platform (Mac / Linux / Android via Termux) Python tool that:
+- Analyzes email text
+- Detects sensitive data (credit card numbers, phone numbers, emails, IDs)
+- Masks or rewrites sensitive parts
+- Outputs a security score (0–100: Safe / Warning / High-Risk)
+- Supports custom DLP rules via JSON config
+
+## Tech Stack
+
+- Python 3
+- CLI tool (`email-sanitizer`)
+- FastAPI-based local API (optional)
+- Works on:
+  - macOS
+  - Linux
+  - Android (Termux)
+
+## Project Status
+
+🚧 Under active development.

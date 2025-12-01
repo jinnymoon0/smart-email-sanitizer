@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Email Sanitizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Email Sanitizer</h1>
+
+    <label for="emailText">Email text</label>
+    <textarea id="emailText" placeholder="Paste your email here..."></textarea>
+
+    <button id="analyzeBtn">Analyze & Sanitize</button>
+
+    <div id="result">
+      <h2>Result</h2>
+      <div id="score"></div>
+      <h3>Sanitized Text</h3>
+      <pre id="sanitizedText"></pre>
+      <h3>Findings</h3>
+      <ul id="findingsList"></ul>
+    </div>
+
+    <div id="error" class="error"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

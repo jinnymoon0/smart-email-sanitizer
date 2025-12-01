@@ -1,0 +1,2 @@
+[console_scripts]
+email-sanitizer = cli.sanitize:main
